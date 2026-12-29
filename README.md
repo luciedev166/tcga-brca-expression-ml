@@ -7,10 +7,13 @@ Project 1 of a personal AI/ML learning roadmap.
 Setting up. No results yet.
 
 ## Question
-To be decided (subtype prediction or TP53 mutation status).
+How well can a model predict a breast tumor's PAM50 subtype from gene
+activity, and how much does performance change when the 50 PAM50 genes
+are removed?
 
 ## Data
-To be decided. Will be documented with source and access date.
+TCGA-BRCA gene expression and clinical data from UCSC Xena.
+Access date and file names will be recorded here.
 
 ## Disclaimer
 Educational project. Not for clinical use.
